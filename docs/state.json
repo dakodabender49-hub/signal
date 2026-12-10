@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T02:39:21+00:00",
+    "generated_at": "2026-12-10T08:53:17+00:00",
     "session": "pre-open",
     "data_mode": "LIVE",
     "as_of_date": "2026-12-09",
@@ -10,8 +10,8 @@
   "backdrop": [
     {
       "name": "VIX",
-      "value": 20.7,
-      "change": -1.1,
+      "value": 22.0,
+      "change": 1.2,
       "note": ""
     },
     {
@@ -28,20 +28,20 @@
     },
     {
       "name": "DXY",
-      "value": 104.68,
-      "change": -0.06,
+      "value": 104.93,
+      "change": 0.28,
       "note": ""
     },
     {
       "name": "Oil",
-      "value": 81.75,
-      "change": -0.54,
+      "value": 81.95,
+      "change": -0.06,
       "note": ""
     },
     {
       "name": "Gold",
-      "value": 3786.1,
-      "change": -11.0,
+      "value": 3796.6,
+      "change": -5.2,
       "note": ""
     }
   ],
@@ -1843,7 +1843,7 @@
       "live": {
         "price": 723.74,
         "change_pct": -0.14,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -3615,7 +3615,7 @@
       "live": {
         "price": 651.9,
         "change_pct": -0.27,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -5375,7 +5375,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 38.7,
+        "pe": 38.9,
         "forward_pe": 33.3,
         "market_cap": 5119251841024,
         "rev_growth": 11.7,
@@ -5400,7 +5400,7 @@
       "live": {
         "price": 348.9,
         "change_pct": -0.96,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -7182,7 +7182,7 @@
       "live": {
         "price": 455.69,
         "change_pct": -0.48,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -8966,7 +8966,7 @@
       "live": {
         "price": 282.88,
         "change_pct": 0.12,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -10762,7 +10762,7 @@
       "live": {
         "price": 256.79,
         "change_pct": -0.29,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -12512,7 +12512,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 14.4,
+        "pe": 14.1,
         "forward_pe": 8.0,
         "market_cap": 3207204700160,
         "rev_growth": 103.2,
@@ -12537,7 +12537,7 @@
       "live": {
         "price": 134.39,
         "change_pct": 1.18,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -14302,7 +14302,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 21.5,
+        "pe": 21.9,
         "forward_pe": 18.3,
         "market_cap": 1664547553280,
         "rev_growth": 26.1,
@@ -14327,7 +14327,7 @@
       "live": {
         "price": 649.0,
         "change_pct": -0.33,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -16112,7 +16112,7 @@
       "live": {
         "price": 351.46,
         "change_pct": 0.7,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -17884,7 +17884,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 10.1,
+        "pe": 9.1,
         "forward_pe": 3.6,
         "market_cap": 838807257088,
         "rev_growth": 379.3,
@@ -17913,7 +17913,7 @@
       "live": {
         "price": 734.96,
         "change_pct": -0.56,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -19700,7 +19700,7 @@
       "live": {
         "price": 437.78,
         "change_pct": -0.02,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -21494,7 +21494,7 @@
       "live": {
         "price": 325.02,
         "change_pct": 2.73,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -23264,8 +23264,8 @@
         ]
       ],
       "fundamentals": {
-        "pe": 126.4,
-        "forward_pe": 74.0,
+        "pe": 124.0,
+        "forward_pe": 73.4,
         "market_cap": 453973442560,
         "rev_growth": 95.9,
         "eps_growth": 144.4,
@@ -23285,7 +23285,7 @@
       "live": {
         "price": 188.0,
         "change_pct": -0.22,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -25056,7 +25056,7 @@
       "live": {
         "price": 107.41,
         "change_pct": 0.02,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -26822,7 +26822,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 34.1,
+        "pe": 31.9,
         "forward_pe": 21.7,
         "market_cap": 66951524352,
         "rev_growth": 11.8,
@@ -26851,7 +26851,7 @@
       "live": {
         "price": 74.11,
         "change_pct": -0.32,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -28635,7 +28635,7 @@
       "live": {
         "price": 13.43,
         "change_pct": 0.75,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -30436,7 +30436,7 @@
       "live": {
         "price": 271.92,
         "change_pct": -0.19,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -32196,7 +32196,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 23.5,
+        "pe": 28.3,
         "forward_pe": null,
         "market_cap": null,
         "rev_growth": null,
@@ -32221,7 +32221,7 @@
       "live": {
         "price": 436.38,
         "change_pct": 0.14,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -34027,7 +34027,7 @@
       "live": {
         "price": 81.08,
         "change_pct": 0.01,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -35825,7 +35825,7 @@
       "live": {
         "price": 56.2,
         "change_pct": -0.0,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -37619,7 +37619,7 @@
       "live": {
         "price": 62.8,
         "change_pct": -0.03,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     },
     {
@@ -39399,7 +39399,7 @@
       "live": {
         "price": 160.8,
         "change_pct": -0.04,
-        "phase": "closed"
+        "phase": "pre-market"
       }
     }
   ],
