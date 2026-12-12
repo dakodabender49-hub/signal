@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T05:29:09+00:00",
+    "generated_at": "2026-12-12T10:35:11+00:00",
     "session": "pre-open",
     "data_mode": "LIVE",
     "as_of_date": "2026-12-11",
@@ -12503,7 +12503,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 13.5,
+        "pe": 13.7,
         "forward_pe": 7.7,
         "market_cap": 3060719943680,
         "rev_growth": 103.2,
@@ -14300,7 +14300,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 23.1,
+        "pe": 23.5,
         "forward_pe": 19.3,
         "market_cap": 1757006921728,
         "rev_growth": 26.1,
@@ -17874,7 +17874,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 9.5,
+        "pe": 10.2,
         "forward_pe": 3.7,
         "market_cap": 858861535232,
         "rev_growth": 379.3,
@@ -21446,8 +21446,8 @@
         ]
       ],
       "fundamentals": {
-        "pe": 44.5,
-        "forward_pe": 18.2,
+        "pe": 37.7,
+        "forward_pe": 11.4,
         "market_cap": 1674589372416,
         "rev_growth": 96.7,
         "eps_growth": 84.6,
@@ -23251,8 +23251,8 @@
         ]
       ],
       "fundamentals": {
-        "pe": 118.3,
-        "forward_pe": 70.1,
+        "pe": 120.7,
+        "forward_pe": 70.7,
         "market_cap": 433299947520,
         "rev_growth": 95.9,
         "eps_growth": 144.4,
@@ -32134,7 +32134,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 27.8,
+        "pe": 23.1,
         "forward_pe": null,
         "market_cap": null,
         "rev_growth": null,
