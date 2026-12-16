@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T05:43:32+00:00",
+    "generated_at": "2026-12-16T09:13:28+00:00",
     "session": "pre-open",
     "data_mode": "LIVE",
     "as_of_date": "2026-12-14",
@@ -10,38 +10,38 @@
   "backdrop": [
     {
       "name": "VIX",
-      "value": "-",
-      "change": 0,
-      "note": "n/a"
+      "value": 24.4,
+      "change": -0.2,
+      "note": ""
     },
     {
       "name": "10Y",
-      "value": 4.84,
+      "value": 4.86,
       "change": -0.02,
       "note": ""
     },
     {
       "name": "30Y",
       "value": 5.24,
-      "change": 0.0,
+      "change": -0.03,
       "note": ""
     },
     {
       "name": "DXY",
-      "value": 106.03,
-      "change": 0.11,
-      "note": ""
-    },
-    {
-      "name": "Oil",
-      "value": 76.44,
+      "value": 106.28,
       "change": 0.36,
       "note": ""
     },
     {
+      "name": "Oil",
+      "value": 76.42,
+      "change": 0.34,
+      "note": ""
+    },
+    {
       "name": "Gold",
-      "value": 3707.6,
-      "change": -30.5,
+      "value": 3682.5,
+      "change": -55.6,
       "note": ""
     }
   ],
@@ -1835,9 +1835,9 @@
         }
       ],
       "live": {
-        "price": 687.7,
-        "change_pct": -1.4,
-        "phase": "closed"
+        "price": 694.22,
+        "change_pct": -0.46,
+        "phase": "pre-market"
       }
     },
     {
@@ -3612,9 +3612,9 @@
         }
       ],
       "live": {
-        "price": 625.47,
-        "change_pct": -1.0,
-        "phase": "closed"
+        "price": 634.24,
+        "change_pct": 0.39,
+        "phase": "pre-market"
       }
     },
     {
@@ -5404,9 +5404,9 @@
         }
       ],
       "live": {
-        "price": 327.22,
-        "change_pct": -1.64,
-        "phase": "closed"
+        "price": 329.06,
+        "change_pct": -1.09,
+        "phase": "pre-market"
       }
     },
     {
@@ -7168,9 +7168,9 @@
         }
       ],
       "live": {
-        "price": 421.25,
-        "change_pct": -1.62,
-        "phase": "closed"
+        "price": 425.5,
+        "change_pct": -0.63,
+        "phase": "pre-market"
       }
     },
     {
@@ -8943,9 +8943,9 @@
         }
       ],
       "live": {
-        "price": 260.9,
-        "change_pct": -2.13,
-        "phase": "closed"
+        "price": 264.07,
+        "change_pct": -0.94,
+        "phase": "pre-market"
       }
     },
     {
@@ -10711,7 +10711,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 20.3,
+        "pe": 20.0,
         "forward_pe": 22.9,
         "market_cap": 2712691802112,
         "rev_growth": 12.1,
@@ -10724,9 +10724,9 @@
         "pos52": 63
       },
       "live": {
-        "price": 250.0,
-        "change_pct": -1.3,
-        "phase": "closed"
+        "price": 252.06,
+        "change_pct": -0.48,
+        "phase": "pre-market"
       }
     },
     {
@@ -12507,9 +12507,9 @@
         }
       ],
       "live": {
-        "price": 117.72,
-        "change_pct": -4.78,
-        "phase": "closed"
+        "price": 121.06,
+        "change_pct": -2.07,
+        "phase": "pre-market"
       }
     },
     {
@@ -14306,9 +14306,9 @@
         }
       ],
       "live": {
-        "price": 656.56,
-        "change_pct": -0.39,
-        "phase": "closed"
+        "price": 663.61,
+        "change_pct": 0.68,
+        "phase": "pre-market"
       }
     },
     {
@@ -16095,9 +16095,9 @@
         }
       ],
       "live": {
-        "price": 364.8,
-        "change_pct": 0.62,
-        "phase": "closed"
+        "price": 373.04,
+        "change_pct": 2.89,
+        "phase": "pre-market"
       }
     },
     {
@@ -17885,9 +17885,9 @@
         }
       ],
       "live": {
-        "price": 742.0,
-        "change_pct": 0.32,
-        "phase": "closed"
+        "price": 769.49,
+        "change_pct": 4.03,
+        "phase": "pre-market"
       }
     },
     {
@@ -19664,9 +19664,9 @@
         }
       ],
       "live": {
-        "price": 412.35,
-        "change_pct": 0.94,
-        "phase": "closed"
+        "price": 428.48,
+        "change_pct": 4.89,
+        "phase": "pre-market"
       }
     },
     {
@@ -21448,9 +21448,9 @@
         }
       ],
       "live": {
-        "price": 347.66,
-        "change_pct": -0.13,
-        "phase": "closed"
+        "price": 356.94,
+        "change_pct": 2.53,
+        "phase": "pre-market"
       }
     },
     {
@@ -23228,8 +23228,8 @@
         ]
       ],
       "fundamentals": {
-        "pe": 117.1,
-        "forward_pe": 69.3,
+        "pe": 119.4,
+        "forward_pe": 69.9,
         "market_cap": 428794216448,
         "rev_growth": 95.9,
         "eps_growth": 144.4,
@@ -23251,9 +23251,9 @@
         }
       ],
       "live": {
-        "price": 177.3,
-        "change_pct": 0.8,
-        "phase": "closed"
+        "price": 179.77,
+        "change_pct": 2.21,
+        "phase": "pre-market"
       }
     },
     {
@@ -25008,9 +25008,9 @@
         }
       ],
       "live": {
-        "price": 89.1,
-        "change_pct": -5.9,
-        "phase": "closed"
+        "price": 89.54,
+        "change_pct": -5.44,
+        "phase": "pre-market"
       }
     },
     {
@@ -26785,9 +26785,9 @@
         }
       ],
       "live": {
-        "price": 63.35,
-        "change_pct": -5.38,
-        "phase": "closed"
+        "price": 64.11,
+        "change_pct": -4.25,
+        "phase": "pre-market"
       }
     },
     {
@@ -28564,9 +28564,9 @@
         }
       ],
       "live": {
-        "price": 11.97,
-        "change_pct": -3.85,
-        "phase": "closed"
+        "price": 12.16,
+        "change_pct": -2.33,
+        "phase": "pre-market"
       }
     },
     {
@@ -30351,9 +30351,9 @@
         }
       ],
       "live": {
-        "price": 256.33,
-        "change_pct": -1.76,
-        "phase": "closed"
+        "price": 257.67,
+        "change_pct": -1.25,
+        "phase": "pre-market"
       }
     },
     {
@@ -32105,7 +32105,7 @@
         ]
       ],
       "fundamentals": {
-        "pe": 26.6,
+        "pe": 22.1,
         "forward_pe": null,
         "market_cap": null,
         "rev_growth": null,
@@ -32124,9 +32124,9 @@
         }
       ],
       "live": {
-        "price": 407.23,
-        "change_pct": -1.84,
-        "phase": "closed"
+        "price": 419.33,
+        "change_pct": 1.07,
+        "phase": "pre-market"
       }
     },
     {
@@ -33917,9 +33917,9 @@
         }
       ],
       "live": {
-        "price": 82.43,
-        "change_pct": 0.11,
-        "phase": "closed"
+        "price": 82.27,
+        "change_pct": -0.09,
+        "phase": "pre-market"
       }
     },
     {
@@ -35694,12 +35694,7 @@
           "k": "tag",
           "t": "tagged resistance 54.30 (pivot S2)"
         }
-      ],
-      "live": {
-        "price": 52.8,
-        "change_pct": -1.6,
-        "phase": "closed"
-      }
+      ]
     },
     {
       "symbol": "XLE",
@@ -37471,9 +37466,9 @@
         }
       ],
       "live": {
-        "price": 56.98,
-        "change_pct": -2.23,
-        "phase": "closed"
+        "price": 56.95,
+        "change_pct": -2.28,
+        "phase": "pre-market"
       }
     },
     {
@@ -39250,9 +39245,9 @@
         }
       ],
       "live": {
-        "price": 151.36,
-        "change_pct": -1.19,
-        "phase": "closed"
+        "price": 154.33,
+        "change_pct": 0.75,
+        "phase": "pre-market"
       }
     }
   ],
