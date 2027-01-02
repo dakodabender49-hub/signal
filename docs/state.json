@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T19:36:44+00:00",
-    "session": "post-close",
+    "generated_at": "2027-01-02T01:15:36+00:00",
+    "session": "pre-open",
     "data_mode": "LIVE",
     "as_of_date": "2026-12-31",
     "disclaimer": "Structural reads and screens only - not financial advice. In SAMPLE mode the numbers are simulated for layout and are NOT live market data.",
@@ -1851,7 +1851,7 @@
       "live": {
         "price": 722.47,
         "change_pct": -0.13,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -3644,7 +3644,7 @@
       "live": {
         "price": 661.96,
         "change_pct": -0.08,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -5439,7 +5439,7 @@
       "live": {
         "price": 337.01,
         "change_pct": -0.09,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -7230,7 +7230,7 @@
       "live": {
         "price": 456.5,
         "change_pct": -0.18,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -9014,7 +9014,7 @@
       "live": {
         "price": 280.51,
         "change_pct": -0.26,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -10801,7 +10801,7 @@
       "live": {
         "price": 269.72,
         "change_pct": -0.11,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -12580,7 +12580,7 @@
       "live": {
         "price": 134.45,
         "change_pct": -0.3,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -14369,7 +14369,7 @@
       "live": {
         "price": 701.78,
         "change_pct": -0.19,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -16161,7 +16161,7 @@
       "live": {
         "price": 389.6,
         "change_pct": -0.1,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -17934,7 +17934,7 @@
       "live": {
         "price": 675.62,
         "change_pct": -0.65,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -19734,7 +19734,7 @@
       "live": {
         "price": 465.01,
         "change_pct": -0.29,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -21511,7 +21511,7 @@
       "live": {
         "price": 387.07,
         "change_pct": 0.06,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -23288,7 +23288,7 @@
       "live": {
         "price": 209.18,
         "change_pct": -0.65,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -25063,7 +25063,7 @@
       "live": {
         "price": 93.85,
         "change_pct": -0.64,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -26847,7 +26847,7 @@
       "live": {
         "price": 69.6,
         "change_pct": -0.51,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -28644,7 +28644,7 @@
       "live": {
         "price": 12.58,
         "change_pct": -0.55,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -30430,7 +30430,7 @@
       "live": {
         "price": 259.3,
         "change_pct": -0.25,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -32199,7 +32199,7 @@
       "live": {
         "price": 430.33,
         "change_pct": -0.16,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -33974,7 +33974,7 @@
       "live": {
         "price": 77.87,
         "change_pct": 0.1,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -35767,7 +35767,7 @@
       "live": {
         "price": 54.89,
         "change_pct": -0.02,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -37569,7 +37569,7 @@
       "live": {
         "price": 62.94,
         "change_pct": 0.32,
-        "phase": "live"
+        "phase": "closed"
       }
     },
     {
@@ -39365,7 +39365,7 @@
       "live": {
         "price": 162.56,
         "change_pct": -0.26,
-        "phase": "live"
+        "phase": "closed"
       }
     }
   ],
